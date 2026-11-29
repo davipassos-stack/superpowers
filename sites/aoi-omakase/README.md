@@ -13,8 +13,10 @@ HTML, CSS e JS puros. Não tem build nem dependências: a pasta inteira já é o
 - [ ] **Título e descrição da página**: nas tags `<title>`, `description` e `og:*` no topo do `index.html`.
 - [ ] **Cardápio, preços, sequência do omakase e horários**: direto no `index.html`. Os dias com sessão ficam também em
       `SITE.diasAbertos` (o formulário só aceita esses dias).
-- [ ] **Fotos**: as de `img/` são de exemplo, do Wikimedia Commons. Troque pelas do restaurante e atualize os créditos no
-      rodapé. Se mantiver alguma, mantenha o crédito (a licença CC BY-SA exige).
+- [ ] **Fotos**: as de `img/` são fotos genéricas de sushi com licença livre, do Wikimedia Commons, sem ligação com
+      nenhum restaurante. Podem ficar no site desde que o crédito do rodapé continue lá (as licenças CC BY e CC BY-SA
+      exigem). Se trocar por fotos do restaurante, atualize os créditos. Não use fotos tiradas do Google Imagens: quase
+      todas têm dono.
 - [ ] **Imagem de compartilhamento**: `share.jpg` (1200×630). Depois de publicar, troque `og:image` pelo endereço
       completo, por exemplo `https://seudominio.com.br/share.jpg`, e ative a linha do `canonical`.
 - [ ] **Ícones**: `favicon.svg`, `favicon-32.png` e `favicon-180.png`.
